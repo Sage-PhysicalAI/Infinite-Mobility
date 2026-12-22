@@ -1,0 +1,10 @@
+# Use a separate Python 3.11 environment for the Blender and USD wheels.
+
+numpy>=1.24
+scipy>=1.10
+Pillow>=10.0
+tqdm>=4.66
+openai>=1.30
+trimesh>=4.0
+usd-core>=24.5
+bpy>=4.2

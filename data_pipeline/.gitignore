@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+logs/
+
+# Track the pipeline configuration templates despite the repository-wide JSON ignore.
+!configs/private_gpt_anno_category_overrides.json
+!configs/private_gpt_anno_exclude.json
